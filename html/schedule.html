@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>برنامه کلاسی | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/schedule.css">
+</head>
+
+<body>
+
+<div class="schedule-page">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه دهم</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="schedule.html" class="menu-item active">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="./assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">3</span>
+            </a>
+
+            <a href="../html/grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="../html/attendance.html" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="../html/exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+
+                <h4>نیاز به راهنمایی داری؟</h4>
+                <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+
+                <a href="#">ارتباط ←</a>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+                <div>
+                    <h2>برنامه کلاسی</h2>
+                    <p>برنامه هفتگی کلاس‌های تو</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button" type="button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <strong>نام دانش‌آموز</strong>
+                        <span>دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Page Content -->
+        <div class="schedule-content">
+
+            <!-- Page Heading -->
+            <section class="page-heading">
+
+                <div>
+                    <span class="heading-label">برنامه آموزشی</span>
+                    <h1>برنامه هفتگی کلاس‌ها</h1>
+                    <p>
+                        برنامه درس‌ها و ساعت‌های کلاس خودت رو در طول هفته ببین.
+                    </p>
+                </div>
+
+                <a href="student.html" class="back-button">
+                    <span>←</span>
+                    بازگشت به داشبورد
+                </a>
+
+            </section>
+
+
+            <!-- Summary Cards -->
+            <section class="summary-grid">
+
+                <div class="summary-card">
+                    <div class="summary-icon green">▤</div>
+                    <div>
+                        <span>تعداد درس‌ها</span>
+                        <h3>۸ درس</h3>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-icon blue">◷</div>
+                    <div>
+                        <span>کلاس‌های روزانه</span>
+                        <h3>۴ زنگ</h3>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-icon orange">☕</div>
+                    <div>
+                        <span>زمان استراحت</span>
+                        <h3>۱۵ دقیقه</h3>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Schedule Table -->
+            <section class="schedule-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h2>جدول برنامه هفتگی</h2>
+                        <p>برنامه نمونه کلاس نهم · سال تحصیلی ۱۴۰۵</p>
+                    </div>
+
+                    <div class="week-badge">
+                        <span class="week-dot"></span>
+                        برنامه هفتگی
+                    </div>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table class="schedule-table">
+
+                        <thead>
+                            <tr>
+                                <th class="time-column">ساعت</th>
+                                <th>شنبه</th>
+                                <th>یکشنبه</th>
+                                <th>دوشنبه</th>
+                                <th>سه‌شنبه</th>
+                                <th>چهارشنبه</th>
+                                <th>پنجشنبه</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <!-- Period 1 -->
+                            <tr>
+                                <td class="time-cell">
+                                    <strong>۸:۰۰</strong>
+                                    <span>۹:۰۰</span>
+                                </td>
+
+                                <td><div class="lesson math"><strong>ریاضی</strong><span>آقای احمدی</span></div></td>
+                                <td><div class="lesson science"><strong>علوم</strong><span>خانم رضایی</span></div></td>
+                                <td><div class="lesson persian"><strong>فارسی</strong><span>آقای کریمی</span></div></td>
+                                <td><div class="lesson english"><strong>زبان انگلیسی</strong><span>خانم محمدی</span></div></td>
+                                <td><div class="lesson math"><strong>ریاضی</strong><span>آقای احمدی</span></div></td>
+                                <td><div class="lesson social"><strong>مطالعات</strong><span>آقای حسینی</span></div></td>
+                            </tr>
+
+
+                            <!-- Period 2 -->
+                            <tr>
+                                <td class="time-cell">
+                                    <strong>۹:۱۵</strong>
+                                    <span>۱۰:۱۵</span>
+                                </td>
+
+                                <td><div class="lesson science"><strong>علوم</strong><span>خانم رضایی</span></div></td>
+                                <td><div class="lesson math"><strong>ریاضی</strong><span>آقای احمدی</span></div></td>
+                                <td><div class="lesson english"><strong>زبان انگلیسی</strong><span>خانم محمدی</span></div></td>
+                                <td><div class="lesson persian"><strong>فارسی</strong><span>آقای کریمی</span></div></td>
+                                <td><div class="lesson social"><strong>مطالعات</strong><span>آقای حسینی</span></div></td>
+                                <td><div class="lesson arabic"><strong>عربی</strong><span>خانم موسوی</span></div></td>
+                            </tr>
+
+
+                            <!-- Break -->
+                            <tr class="break-row">
+                                <td colspan="7">
+                                    <div class="break-content">
+                                        <span>☕</span>
+                                        <strong>زنگ استراحت</strong>
+                                        <span>۱۰:۱۵ تا ۱۰:۳۰</span>
+                                    </div>
+                                </td>
+                            </tr>
+
+
+                            <!-- Period 3 -->
+                            <tr>
+                                <td class="time-cell">
+                                    <strong>۱۰:۳۰</strong>
+                                    <span>۱۱:۳۰</span>
+                                </td>
+
+                                <td><div class="lesson persian"><strong>فارسی</strong><span>آقای کریمی</span></div></td>
+                                <td><div class="lesson english"><strong>زبان انگلیسی</strong><span>خانم محمدی</span></div></td>
+                                <td><div class="lesson science"><strong>علوم</strong><span>خانم رضایی</span></div></td>
+                                <td><div class="lesson math"><strong>ریاضی</strong><span>آقای احمدی</span></div></td>
+                                <td><div class="lesson arabic"><strong>عربی</strong><span>خانم موسوی</span></div></td>
+                                <td><div class="lesson religion"><strong>دینی</strong><span>آقای جعفری</span></div></td>
+                            </tr>
+
+
+                            <!-- Period 4 -->
+                            <tr>
+                                <td class="time-cell">
+                                    <strong>۱۱:۴۵</strong>
+                                    <span>۱۲:۴۵</span>
+                                </td>
+
+                                <td><div class="lesson english"><strong>زبان انگلیسی</strong><span>خانم محمدی</span></div></td>
+                                <td><div class="lesson social"><strong>مطالعات</strong><span>آقای حسینی</span></div></td>
+                                <td><div class="lesson religion"><strong>دینی</strong><span>آقای جعفری</span></div></td>
+                                <td><div class="lesson science"><strong>علوم</strong><span>خانم رضایی</span></div></td>
+                                <td><div class="lesson persian"><strong>فارسی</strong><span>آقای کریمی</span></div></td>
+                                <td><div class="lesson sport"><strong>ورزش</strong><span>آقای مرادی</span></div></td>
+                            </tr>
+
+
+                            <!-- Period 5 -->
+                            <tr>
+                                <td class="time-cell">
+                                    <strong>۱۳:۰۰</strong>
+                                    <span>۱۴:۰۰</span>
+                                </td>
+
+                                <td><div class="lesson sport"><strong>ورزش</strong><span>آقای مرادی</span></div></td>
+                                <td><div class="lesson religion"><strong>دینی</strong><span>آقای جعفری</span></div></td>
+                                <td><div class="lesson social"><strong>مطالعات</strong><span>آقای حسینی</span></div></td>
+                                <td><div class="lesson sport"><strong>ورزش</strong><span>آقای مرادی</span></div></td>
+                                <td><div class="lesson science"><strong>علوم</strong><span>خانم رضایی</span></div></td>
+                                <td><div class="lesson empty-lesson"><span>—</span></div></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="table-note">
+                    <span class="note-icon">ℹ</span>
+                    <p>
+                        این برنامه فعلاً نمونه است و ممکن است با برنامه واقعی مدرسه متفاوت باشد.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- Weekly Info -->
+            <section class="bottom-info-grid">
+
+                <div class="info-card">
+                    <div class="info-card-icon">📚</div>
+                    <div>
+                        <h3>روزهای آموزشی</h3>
+                        <p>شنبه تا پنجشنبه</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-icon">⏰</div>
+                    <div>
+                        <h3>شروع کلاس‌ها</h3>
+                        <p>ساعت ۸ صبح</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-icon">🎓</div>
+                    <div>
+                        <h3>پایه تحصیلی</h3>
+                        <p>پایه 10</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            © ۱۴۰۵ SMART SCHOOL | تمامی حقوق محفوظ است.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

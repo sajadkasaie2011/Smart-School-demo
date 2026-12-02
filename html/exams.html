@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>آزمون‌ها | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/exams.css">
+</head>
+
+<body>
+
+<div class="student-dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <!-- PROFILE -->
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه نهم</span>
+            </div>
+        </div>
+
+        <!-- MENU -->
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="./student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="./schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="./assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">0</span>
+            </a>
+
+            <a href="./grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="./attendance.html" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="./exams.html" class="menu-item active">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="./notifications.html" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="./login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+
+                <a href="#">ارتباط ←</a>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+                <div class="topbar-title">
+                    <h2>آزمون‌های من</h2>
+                    <p>آزمون‌هایت را مدیریت و نتایج را بررسی کن!</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <strong>نام دانش‌آموز</strong>
+                        <span>دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <div class="dashboard-content exams-content">
+
+            <!-- PAGE HEADER -->
+            <section class="exams-page-header">
+
+                <div class="exams-heading">
+                    <span class="exams-label">EXAM CENTER</span>
+                    <h1>آزمون‌های من</h1>
+                    <p>
+                        آزمون‌های پیش رو را ببین، در آزمون‌ها شرکت کن
+                        و نتایج خودت را بررسی کن.
+                    </p>
+                </div>
+
+                <div class="exams-header-icon">
+                    <span>📝</span>
+                    <div class="exams-header-decoration"></div>
+                </div>
+
+            </section>
+
+
+            <!-- STATS -->
+            <section class="exams-stats-grid">
+
+                <div class="exam-stat-card">
+                    <div class="exam-stat-icon upcoming-icon">📅</div>
+                    <div class="exam-stat-info">
+                        <span>آزمون‌های پیش رو</span>
+                        <h2>۳</h2>
+                    </div>
+                </div>
+
+                <div class="exam-stat-card">
+                    <div class="exam-stat-icon completed-icon">✓</div>
+                    <div class="exam-stat-info">
+                        <span>آزمون‌های انجام شده</span>
+                        <h2>۸</h2>
+                    </div>
+                </div>
+
+                <div class="exam-stat-card">
+                    <div class="exam-stat-icon average-icon">★</div>
+                    <div class="exam-stat-info">
+                        <span>میانگین آزمون‌ها</span>
+                        <h2>۱۸.۲۵</h2>
+                    </div>
+                </div>
+
+                <div class="exam-stat-card">
+                    <div class="exam-stat-icon pending-icon">◷</div>
+                    <div class="exam-stat-info">
+                        <span>آزمون‌های در انتظار</span>
+                        <h2>۱</h2>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- UPCOMING EXAMS -->
+            <section class="exams-section">
+
+                <div class="exams-section-header">
+                    <div>
+                        <h3>آزمون‌های پیش رو</h3>
+                        <p>برای شرکت در آزمون‌های فعال آماده شو</p>
+                    </div>
+
+                    <span class="exams-section-count">۳ آزمون</span>
+                </div>
+
+
+                <div class="exams-list">
+
+
+                    <!-- MATH -->
+                    <article class="exam-card">
+
+                        <div class="exam-card-top">
+                            <div class="exam-subject-icon math-exam-icon">∑</div>
+
+                            <span class="exam-status exam-status-upcoming">
+                                پیش رو
+                            </span>
+                        </div>
+
+                        <div class="exam-card-body">
+                            <h4>آزمون ریاضی فصل سوم</h4>
+                            <p>معادلات و عبارت‌های جبری</p>
+                        </div>
+
+                        <div class="exam-card-details">
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">📅</span>
+                                <div>
+                                    <small>تاریخ آزمون</small>
+                                    <strong>۱۴۰۵/۰۹/۰۵</strong>
+                                </div>
+                            </div>
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">⏱</span>
+                                <div>
+                                    <small>مدت زمان</small>
+                                    <strong>۴۵ دقیقه</strong>
+                                </div>
+                            </div>
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">❓</span>
+                                <div>
+                                    <small>تعداد سؤال</small>
+                                    <strong>۲۰ سؤال</strong>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="exam-card-footer">
+                            <span class="exam-card-teacher">👨‍🏫 آقای احمدی</span>
+                            <a href="#" class="exam-action exam-action-blue">
+                                جزئیات آزمون
+                                <span>←</span>
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SCIENCE -->
+                    <article class="exam-card">
+
+                        <div class="exam-card-top">
+                            <div class="exam-subject-icon science-exam-icon">⚗</div>
+
+                            <span class="exam-status exam-status-upcoming">
+                                پیش رو
+                            </span>
+                        </div>
+
+                        <div class="exam-card-body">
+                            <h4>آزمون علوم</h4>
+                            <p>فصل دوم · مواد و ویژگی‌های آن‌ها</p>
+                        </div>
+
+                        <div class="exam-card-details">
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">📅</span>
+                                <div>
+                                    <small>تاریخ آزمون</small>
+                                    <strong>۱۴۰۵/۰۹/۰۸</strong>
+                                </div>
+                            </div>
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">⏱</span>
+                                <div>
+                                    <small>مدت زمان</small>
+                                    <strong>۶۰ دقیقه</strong>
+                                </div>
+                            </div>
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">❓</span>
+                                <div>
+                                    <small>تعداد سؤال</small>
+                                    <strong>۲۵ سؤال</strong>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="exam-card-footer">
+                            <span class="exam-card-teacher">👩‍🏫 خانم رضایی</span>
+                            <a href="#" class="exam-action exam-action-blue">
+                                جزئیات آزمون
+                                <span>←</span>
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- ENGLISH -->
+                    <article class="exam-card">
+
+                        <div class="exam-card-top">
+                            <div class="exam-subject-icon english-exam-icon">A</div>
+
+                            <span class="exam-status exam-status-soon">
+                                نزدیک
+                            </span>
+                        </div>
+
+                        <div class="exam-card-body">
+                            <h4>آزمون زبان انگلیسی</h4>
+                            <p>لغات و گرامر درس چهارم</p>
+                        </div>
+
+                        <div class="exam-card-details">
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">📅</span>
+                                <div>
+                                    <small>تاریخ آزمون</small>
+                                    <strong>۱۴۰۵/۰۹/۱۰</strong>
+                                </div>
+                            </div>
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">⏱</span>
+                                <div>
+                                    <small>مدت زمان</small>
+                                    <strong>۳۰ دقیقه</strong>
+                                </div>
+                            </div>
+
+                            <div class="exam-detail">
+                                <span class="exam-detail-icon">❓</span>
+                                <div>
+                                    <small>تعداد سؤال</small>
+                                    <strong>۱۵ سؤال</strong>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="exam-card-footer">
+                            <span class="exam-card-teacher">👩‍🏫 خانم محمدی</span>
+                            <a href="#" class="exam-action exam-action-blue">
+                                جزئیات آزمون
+                                <span>←</span>
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- COMPLETED EXAMS -->
+            <section class="exams-section completed-exams-section">
+
+                <div class="exams-section-header">
+                    <div>
+                        <h3>آزمون‌های انجام شده</h3>
+                        <p>نتایج آزمون‌های قبلی خود را مشاهده کن</p>
+                    </div>
+
+                    <a href="#" class="exams-view-all">مشاهده همه ←</a>
+                </div>
+
+
+                <div class="completed-exams-list">
+
+                    <div class="completed-exam-item">
+
+                        <div class="completed-exam-subject">
+                            <div class="completed-subject-icon math-exam-icon">∑</div>
+
+                            <div>
+                                <h4>آزمون ریاضی فصل دوم</h4>
+                                <span>۱۴۰۵/۰۸/۲۰</span>
+                            </div>
+                        </div>
+
+                        <div class="completed-exam-score">
+                            <strong class="score-green">۱۹</strong>
+                            <small>از ۲۰</small>
+                        </div>
+
+                        <span class="completed-status">تکمیل شده</span>
+
+                        <a href="#" class="result-link">مشاهده نتیجه</a>
+
+                    </div>
+
+
+                    <div class="completed-exam-item">
+
+                        <div class="completed-exam-subject">
+                            <div class="completed-subject-icon science-exam-icon">⚗</div>
+
+                            <div>
+                                <h4>آزمون علوم فصل اول</h4>
+                                <span>۱۴۰۵/۰۸/۱۵</span>
+                            </div>
+                        </div>
+
+                        <div class="completed-exam-score">
+                            <strong class="score-blue">۱۸.۵</strong>
+                            <small>از ۲۰</small>
+                        </div>
+
+                        <span class="completed-status">تکمیل شده</span>
+
+                        <a href="#" class="result-link">مشاهده نتیجه</a>
+
+                    </div>
+
+
+                    <div class="completed-exam-item">
+
+                        <div class="completed-exam-subject">
+                            <div class="completed-subject-icon persian-exam-icon">✎</div>
+
+                            <div>
+                                <h4>آزمون فارسی درس سوم</h4>
+                                <span>۱۴۰۵/۰۸/۱۰</span>
+                            </div>
+                        </div>
+
+                        <div class="completed-exam-score">
+                            <strong class="score-orange">۱۷</strong>
+                            <small>از ۲۰</small>
+                        </div>
+
+                        <span class="completed-status">تکمیل شده</span>
+
+                        <a href="#" class="result-link">مشاهده نتیجه</a>
+
+                    </div>
+
+
+                    <div class="completed-exam-item">
+
+                        <div class="completed-exam-subject">
+                            <div class="completed-subject-icon english-exam-icon">A</div>
+
+                            <div>
+                                <h4>آزمون زبان درس سوم</h4>
+                                <span>۱۴۰۵/۰۸/۰۵</span>
+                            </div>
+                        </div>
+
+                        <div class="completed-exam-score">
+                            <strong class="score-green">۲۰</strong>
+                            <small>از ۲۰</small>
+                        </div>
+
+                        <span class="completed-status">تکمیل شده</span>
+
+                        <a href="#" class="result-link">مشاهده نتیجه</a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXAM NOTE -->
+            <section class="exam-notice">
+
+                <div class="exam-notice-icon">💡</div>
+
+                <div class="exam-notice-text">
+                    <h4>نکته مهم</h4>
+                    <p>
+                        پیش از شروع آزمون، از اتصال اینترنت و آماده بودن خود مطمئن شوید.
+                        زمان آزمون پس از شروع محاسبه خواهد شد.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                <p>© 2026 SMART SCHOOL | تمامی حقوق محفوظ است.</p>
+                <span>ساخته شده برای یادگیری بهتر 🌱</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- SIDEBAR OVERLAY -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<script src="../js/student.js"></script>
+
+</body>
+</html>

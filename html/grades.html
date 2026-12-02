@@ -1,0 +1,565 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نمرات من | SMART SCHOOL</title>
+
+    <!-- CSS اصلی داشبورد -->
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/grades.css">
+</head>
+<body>
+
+<div class="student-dashboard">
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه نهم</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">0</span>
+            </a>
+
+            <a href="grades.html" class="menu-item active">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="../html/attendance.html" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="../html/exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+
+                <div class="help-icon">?</div>
+
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+
+                <a href="#">ارتباط ←</a>
+
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+    <main class="main-content">
+
+
+        <!-- =========================
+             TOPBAR
+        ========================== -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+
+                <button class="menu-toggle" id="menuToggle">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>نمرات من</h2>
+                    <p>وضعیت تحصیلی و نمرات این ترم</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <strong>نام دانش‌آموز</strong>
+                        <span>دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =========================
+             DASHBOARD CONTENT
+        ========================== -->
+        <div class="dashboard-content">
+
+
+            <!-- PAGE INTRO -->
+            <section class="grades-heading">
+
+                <div class="grades-heading-text">
+
+                    <span class="grades-label">
+                        کارنامه آموزشی
+                    </span>
+
+                    <h1>نمرات من</h1>
+
+                    <p>
+                        در این بخش می‌تونی نمرات ثبت‌شده،
+                        وضعیت درسی و عملکردت در درس‌های مختلف
+                        رو مشاهده کنی.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 GRADES STATS
+            ========================== -->
+            <section class="stats-grid grades-stats">
+
+                <!-- Average -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon green-icon">★</div>
+                        <span class="stat-caption">میانگین کل</span>
+                    </div>
+
+                    <h2>۱۸.۷۵</h2>
+
+                    <div class="stat-footer">
+                        میانگین نمرات ثبت‌شده
+                    </div>
+
+                </div>
+
+
+                <!-- Subjects -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon blue-icon">▤</div>
+                        <span class="stat-caption">تعداد درس‌ها</span>
+                    </div>
+
+                    <h2>۶ <small>درس</small></h2>
+
+                    <div class="stat-footer">
+                        درس‌های این ترم
+                    </div>
+
+                </div>
+
+
+                <!-- Highest Grade -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon orange-icon">▲</div>
+                        <span class="stat-caption">بالاترین نمره</span>
+                    </div>
+
+                    <h2>۲۰</h2>
+
+                    <div class="stat-footer">
+                        بهترین نمره ثبت‌شده
+                    </div>
+
+                </div>
+
+
+                <!-- Graded Subjects -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon purple-icon">✓</div>
+                        <span class="stat-caption">نمرات ثبت‌شده</span>
+                    </div>
+
+                    <h2>۶</h2>
+
+                    <div class="stat-footer">
+                        نمره ثبت‌شده توسط معلمان
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 GRADES TABLE
+            ========================== -->
+            <section class="dashboard-card grades-main-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h3>کارنامه درسی</h3>
+                        <p>مشاهده نمرات درس‌های مختلف</p>
+                    </div>
+
+                    <span class="grades-semester">
+                        نیم‌سال اول
+                    </span>
+
+                </div>
+
+
+                <!-- Grades Table -->
+                <div class="grades-table-wrapper">
+
+                    <table class="grades-table">
+
+                        <thead>
+                            <tr>
+                                <th>نام درس</th>
+                                <th>نام معلم</th>
+                                <th>عنوان ارزیابی</th>
+                                <th>نمره</th>
+                                <th>تاریخ ثبت</th>
+                                <th>وضعیت</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <!-- Math -->
+                            <tr>
+                                <td>
+                                    <div class="grades-subject">
+                                        <div class="grades-subject-icon math">
+                                            ∑
+                                        </div>
+                                        <strong>ریاضی</strong>
+                                    </div>
+                                </td>
+
+                                <td>آقای احمدی</td>
+
+                                <td>آزمون فصل سوم</td>
+
+                                <td>
+                                    <span class="grades-score excellent-score">
+                                        ۱۹
+                                    </span>
+                                    <small class="score-out-of">از ۲۰</small>
+                                </td>
+
+                                <td>۱۴۰۵/۰۹/۱۰</td>
+
+                                <td>
+                                    <span class="grade-status excellent">
+                                        عالی
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <!-- Science -->
+                            <tr>
+                                <td>
+                                    <div class="grades-subject">
+                                        <div class="grades-subject-icon science">
+                                            ⚗
+                                        </div>
+                                        <strong>علوم</strong>
+                                    </div>
+                                </td>
+
+                                <td>خانم رضایی</td>
+
+                                <td>آزمون فصل دوم</td>
+
+                                <td>
+                                    <span class="grades-score good-score">
+                                        ۱۸.۵
+                                    </span>
+                                    <small class="score-out-of">از ۲۰</small>
+                                </td>
+
+                                <td>۱۴۰۵/۰۹/۱۲</td>
+
+                                <td>
+                                    <span class="grade-status good">
+                                        خیلی خوب
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <!-- Persian -->
+                            <tr>
+                                <td>
+                                    <div class="grades-subject">
+                                        <div class="grades-subject-icon persian">
+                                            ✎
+                                        </div>
+                                        <strong>فارسی</strong>
+                                    </div>
+                                </td>
+
+                                <td>آقای کریمی</td>
+
+                                <td>امتحان درس چهارم</td>
+
+                                <td>
+                                    <span class="grades-score excellent-score">
+                                        ۲۰
+                                    </span>
+                                    <small class="score-out-of">از ۲۰</small>
+                                </td>
+
+                                <td>۱۴۰۵/۰۹/۱۴</td>
+
+                                <td>
+                                    <span class="grade-status excellent">
+                                        عالی
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <!-- English -->
+                            <tr>
+                                <td>
+                                    <div class="grades-subject">
+                                        <div class="grades-subject-icon english">
+                                            A
+                                        </div>
+                                        <strong>زبان انگلیسی</strong>
+                                    </div>
+                                </td>
+
+                                <td>خانم محمدی</td>
+
+                                <td>آزمون لغات</td>
+
+                                <td>
+                                    <span class="grades-score good-score">
+                                        ۱۷.۵
+                                    </span>
+                                    <small class="score-out-of">از ۲۰</small>
+                                </td>
+
+                                <td>۱۴۰۵/۰۹/۱۶</td>
+
+                                <td>
+                                    <span class="grade-status good">
+                                        خیلی خوب
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <!-- Social Studies -->
+                            <tr>
+                                <td>
+                                    <div class="grades-subject">
+                                        <div class="grades-subject-icon social">
+                                            ◈
+                                        </div>
+                                        <strong>مطالعات اجتماعی</strong>
+                                    </div>
+                                </td>
+
+                                <td>آقای موسوی</td>
+
+                                <td>فعالیت کلاسی</td>
+
+                                <td>
+                                    <span class="grades-score good-score">
+                                        ۱۸
+                                    </span>
+                                    <small class="score-out-of">از ۲۰</small>
+                                </td>
+
+                                <td>۱۴۰۵/۰۹/۱۸</td>
+
+                                <td>
+                                    <span class="grade-status good">
+                                        خیلی خوب
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <!-- Quran -->
+                            <tr>
+                                <td>
+                                    <div class="grades-subject">
+                                        <div class="grades-subject-icon quran">
+                                            ✧
+                                        </div>
+                                        <strong>قرآن</strong>
+                                    </div>
+                                </td>
+
+                                <td>خانم حسینی</td>
+
+                                <td>ارزیابی کلاسی</td>
+
+                                <td>
+                                    <span class="grades-score excellent-score">
+                                        ۱۹.۵
+                                    </span>
+                                    <small class="score-out-of">از ۲۰</small>
+                                </td>
+
+                                <td>۱۴۰۵/۰۹/۲۰</td>
+
+                                <td>
+                                    <span class="grade-status excellent">
+                                        عالی
+                                    </span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 NOTE
+            ========================== -->
+            <section class="grades-note">
+
+                <div class="grades-note-icon">
+                    ℹ
+                </div>
+
+                <div class="grades-note-content">
+
+                    <h3>درباره نمرات</h3>
+
+                    <p>
+                        نمرات نمایش‌داده‌شده در این صفحه نمونه هستند.
+                        در نسخه نهایی، پس از اتصال به پنل معلم،
+                        نمرات ثبت‌شده توسط معلمان به‌صورت خودکار
+                        در این قسمت نمایش داده خواهند شد.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 FOOTER
+            ========================== -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    © 2026 SMART SCHOOL | تمامی حقوق محفوظ است.
+                </p>
+
+                <span>
+                    ساخته شده برای یادگیری بهتر 🌱
+                </span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+<!-- Dashboard JavaScript -->
+<script src="../js/student.js"></script>
+
+</body>
+</html>

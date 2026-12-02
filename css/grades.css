@@ -1,0 +1,385 @@
+
+/* ==========================================
+   SMART SCHOOL
+   GRADES PAGE - نمرات دانش‌آموز
+   استایل مخصوص محتوای نمرات
+========================================== */
+
+/* عنوان صفحه نمرات */
+.grades-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.grades-page-header h1 {
+    color: #20392c;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.grades-page-header p {
+    color: #839087;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.grades-label {
+    display: inline-block;
+    background: #e8f6ee;
+    color: #198754;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* ==========================================
+   SUMMARY CARDS
+========================================== */
+
+.grades-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.grades-summary-card {
+    background: #ffffff;
+    border: 1px solid #e8eee9;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(30, 70, 45, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.grades-summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(30, 70, 45, 0.07);
+}
+
+.grades-summary-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.grades-summary-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 20px;
+}
+
+.grades-icon-green {
+    color: #198754;
+    background: #e8f6ee;
+}
+
+.grades-icon-blue {
+    color: #3974d8;
+    background: #eaf2ff;
+}
+
+.grades-icon-orange {
+    color: #e9952c;
+    background: #fff1df;
+}
+
+.grades-summary-title {
+    color: #7d8982;
+    font-size: 13px;
+}
+
+.grades-summary-card h2 {
+    color: #20392c;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 20px 0 10px;
+}
+
+.grades-summary-description {
+    color: #89958e;
+    font-size: 12px;
+}
+
+/* ==========================================
+   GRADES MAIN CARD
+========================================== */
+
+.grades-card {
+    background: #ffffff;
+    border: 1px solid #e8eee9;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 18px rgba(30, 70, 45, 0.04);
+}
+
+.grades-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.grades-card-header h2 {
+    color: #20392c;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.grades-card-header p {
+    color: #87938c;
+    font-size: 13px;
+    margin: 0;
+}
+
+.grades-semester-badge {
+    color: #198754;
+    background: #e8f6ee;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.grades-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border: 1px solid #edf1ee;
+    border-radius: 14px;
+}
+
+.grades-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.grades-table thead {
+    background: #f5f9f6;
+}
+
+.grades-table th {
+    padding: 17px 18px;
+    color: #66776c;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.grades-table td {
+    padding: 17px 18px;
+    border-top: 1px solid #edf1ee;
+    color: #65756a;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.grades-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.grades-table tbody tr:hover {
+    background: #f8fbf9;
+}
+
+.grades-table td:first-child {
+    color: #2b4233;
+    font-weight: 600;
+}
+
+.grade-value {
+    color: #198754 !important;
+    font-size: 16px !important;
+    font-weight: 800;
+}
+
+/* ==========================================
+   GRADE STATUS
+========================================== */
+
+.grade-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.grade-status.excellent {
+    color: #198754;
+    background: #e8f6ee;
+}
+
+.grade-status.good {
+    color: #3974d8;
+    background: #eaf2ff;
+}
+
+.grade-status.average {
+    color: #d38a27;
+    background: #fff4e3;
+}
+
+.grade-status.needs-improvement {
+    color: #d95d53;
+    background: #fff0ed;
+}
+
+/* ==========================================
+   GRADE NOTE
+========================================== */
+
+.grades-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px 22px;
+    margin-bottom: 24px;
+    background: #f0f8f3;
+    border: 1px solid #dcefe4;
+    border-radius: 17px;
+}
+
+.grades-note-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #198754;
+    background: #e0f2e7;
+    border-radius: 13px;
+    font-size: 19px;
+}
+
+.grades-note-content h3 {
+    color: #286440;
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+.grades-note-content p {
+    color: #718579;
+    font-size: 12px;
+    line-height: 2;
+    margin: 0;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+    .grades-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .grades-page-header h1 {
+        font-size: 22px;
+    }
+
+    .grades-page-header p {
+        font-size: 12px;
+    }
+
+    .grades-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .grades-summary-card {
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .grades-summary-card h2 {
+        font-size: 25px;
+        margin: 15px 0 9px;
+    }
+
+    .grades-summary-title {
+        font-size: 11px;
+    }
+
+    .grades-summary-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    .grades-card {
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .grades-card-header h2 {
+        font-size: 16px;
+    }
+
+    .grades-card-header p {
+        font-size: 11px;
+    }
+
+    .grades-table th,
+    .grades-table td {
+        padding: 14px;
+        font-size: 12px;
+    }
+
+    .grades-note {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .grades-note-content p {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 400px) {
+    .grades-summary {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .grades-summary-card {
+        padding: 12px;
+    }
+
+    .grades-summary-card h2 {
+        font-size: 22px;
+    }
+
+    .grades-summary-description {
+        font-size: 10px;
+    }
+}

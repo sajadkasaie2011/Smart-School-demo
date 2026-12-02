@@ -1,0 +1,434 @@
+/* =========================================
+   SMART SCHOOL - REGISTER PAGE
+   Landing Page Color Theme
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #F8FAFC;
+    color: #172033;
+}
+
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #F8FAFC;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.register-header {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E5EAF0;
+    padding: 18px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.register-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    background: #00943D;
+    color: #FFFFFF;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 900;
+    box-shadow: 0 5px 15px rgba(0, 148, 61, 0.15);
+}
+
+.logo-text h1 {
+    color: #021B45;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.logo-text span {
+    display: block;
+    color: #64748B;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Back Link */
+
+.register-back {
+    color: #00943D;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.register-back:hover {
+    color: #007A32;
+}
+
+/* =========================================
+   MAIN BACKGROUND
+========================================= */
+
+.register-main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(0, 148, 61, 0.06),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(112, 213, 0, 0.05),
+            transparent 35%
+        ),
+        #F8FAFC;
+}
+
+.register-wrapper {
+    width: 100%;
+    max-width: 510px;
+}
+
+/* =========================================
+   REGISTER CARD
+========================================= */
+
+.register-card {
+    position: relative;
+    background: #FFFFFF;
+    padding: 40px;
+    border: 1px solid #E5EAF0;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(2, 27, 69, 0.08);
+    overflow: hidden;
+}
+
+/* Green top line */
+
+.register-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(
+        90deg,
+        #70D500,
+        #00943D,
+        #007A32
+    );
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.register-logo {
+    width: 78px;
+    height: 78px;
+    background: #EAF7EF;
+    color: #00943D;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: 900;
+    margin: 0 auto 25px;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.register-title {
+    text-align: center;
+    color: #021B45;
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.register-description {
+    text-align: center;
+    color: #64748B;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 32px;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+
+.register-form > label:not(.register-terms) {
+    display: block;
+    color: #021B45;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+/* Inputs and Select */
+
+.register-form > input,
+.register-form > select,
+.register-password-box input {
+    width: 100%;
+    height: 54px;
+    padding: 0 15px;
+    background: #F8FAFC;
+    border: 1px solid #E5EAF0;
+    border-radius: 12px;
+    color: #172033;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 22px;
+    transition: all 0.3s ease;
+}
+
+.register-form input::placeholder {
+    color: #94A3B8;
+}
+
+/* Focus */
+
+.register-form > input:focus,
+.register-form > select:focus,
+.register-password-box input:focus {
+    border-color: #00943D;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(0, 148, 61, 0.09);
+}
+
+/* =========================================
+   PASSWORD
+========================================= */
+
+.register-password-box {
+    position: relative;
+    width: 100%;
+}
+
+.register-password-box input {
+    padding-left: 75px;
+}
+
+.register-toggle-password {
+    position: absolute;
+    left: 14px;
+    top: 15px;
+    background: transparent;
+    border: none;
+    color: #00943D;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.register-toggle-password:hover {
+    color: #007A32;
+}
+
+/* =========================================
+   SELECT
+========================================= */
+
+.register-form select {
+    cursor: pointer;
+}
+
+/* =========================================
+   TERMS
+========================================= */
+
+.register-terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+
+.register-terms input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #00943D;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.register-submit {
+    width: 100%;
+    height: 54px;
+    border: none;
+    border-radius: 12px;
+    background: #00943D;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0, 148, 61, 0.18);
+}
+
+.register-submit:hover {
+    background: #007A32;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 148, 61, 0.22);
+}
+
+.register-submit:active {
+    transform: translateY(0);
+}
+
+/* =========================================
+   LOGIN LINK
+========================================= */
+
+.register-footer {
+    text-align: center;
+    margin-top: 28px;
+    color: #64748B;
+    font-size: 14px;
+}
+
+.register-footer a {
+    color: #00943D;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.register-footer a:hover {
+    color: #007A32;
+}
+
+/* =========================================
+   PAGE FOOTER
+========================================= */
+
+/* PAGE FOOTER */
+
+.register-bottom {
+    background: #FFFFFF;
+    color: #64748B;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    border-top: 1px solid #E5EAF0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .register-main {
+        padding: 35px 15px;
+    }
+
+    .register-card {
+        padding: 32px 25px;
+    }
+
+    .register-title {
+        font-size: 25px;
+    }
+
+    .register-header-content {
+        width: 92%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .register-card {
+        padding: 28px 18px;
+        border-radius: 18px;
+    }
+
+    .register-title {
+        font-size: 23px;
+    }
+
+    .register-description {
+        font-size: 13px;
+    }
+
+    .logo-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .logo-text h1 {
+        font-size: 17px;
+    }
+
+    .logo-text span {
+        font-size: 11px;
+    }
+
+    .register-back {
+        font-size: 12px;
+    }
+
+    .register-bottom {
+        font-size: 11px;
+    }
+}

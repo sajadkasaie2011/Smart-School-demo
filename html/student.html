@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>پنل دانش‌آموز | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/student.css">
+</head>
+
+<body>
+
+<div class="student-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه نهم</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="#" class="menu-item active">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="./schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="./assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">0</span>
+            </a>
+
+            <a href="../html/grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="../html/attendance.html" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="../html/exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+
+                <a href="#">ارتباط ←</a>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+                <div>
+                    <h2>داشبورد دانش‌آموز</h2>
+                    <p>به پنل هوشمند مدرسه خوش آمدی!</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="topbar-user">
+                        <div class="topbar-avatar">د</div>
+
+                        <div class="topbar-user-info">
+                            <strong>نام دانش‌آموز</strong>
+                            <span>دانش‌آموز</span>
+                </div>
+
+                <span class="dropdown-arrow">⌄</span>
+            </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Content -->
+        <div class="dashboard-content">
+
+            <!-- Welcome -->
+            <section class="welcome-card">
+
+                <div class="welcome-text">
+                    <span class="welcome-label">داشبورد آموزشی</span>
+
+                    <h1>سلام دانش‌آموز! 👋</h1>
+
+                    <p>
+                        آماده‌ای امروز هم یک قدم به موفقیت نزدیک‌تر بشی؟
+                        وضعیت تحصیلی و فعالیت‌هات رو اینجا بررسی کن.
+                    </p>
+
+                    <a href="#" class="welcome-button">
+                        مشاهده برنامه امروز
+                        <span>←</span>
+                    </a>
+                </div>
+
+                <div class="welcome-illustration">
+                    <div class="welcome-circle">
+                        <span>🎓</span>
+                    </div>
+                    <div class="welcome-decoration decoration-one"></div>
+                    <div class="welcome-decoration decoration-two"></div>
+                </div>
+
+            </section>
+
+
+            <!-- Stats -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon green-icon">★</div>
+                        <span class="stat-caption">میانگین نمرات</span>
+                    </div>
+
+                    <h2>۱۸.۷۵</h2>
+
+                    <div class="stat-footer">
+                        <span class="stat-positive">▲ ۰.۵</span>
+                        <span>نسبت به ماه قبل</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon blue-icon">▤</div>
+                        <span class="stat-caption">تکالیف باقی‌مانده</span>
+                    </div>
+
+                    <h2>۳ <small>تکلیف</small></h2>
+
+                    <div class="stat-footer">
+                        <span class="stat-warning">نیازمند انجام</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon orange-icon">◷</div>
+                        <span class="stat-caption">حضور در کلاس</span>
+                    </div>
+
+                    <h2>۹۶٪</h2>
+
+                    <div class="stat-footer">
+                        <span>عملکرد این ترم</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon purple-icon">▣</div>
+                        <span class="stat-caption">آزمون‌های پیش رو</span>
+                    </div>
+
+                    <h2>۲ <small>آزمون</small></h2>
+
+                    <div class="stat-footer">
+                        <span>در هفته آینده</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Middle Section -->
+            <section class="dashboard-grid">
+
+                <!-- Schedule -->
+                <div class="dashboard-card schedule-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h3>برنامه امروز</h3>
+                            <p>کلاس‌های روزانه تو</p>
+                        </div>
+
+                        <a href="#" class="view-all">مشاهده همه</a>
+                    </div>
+
+                    <div class="schedule-list">
+
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <strong>۸:۰۰</strong>
+                                <span>۹:۰۰</span>
+                            </div>
+
+                            <div class="schedule-color math"></div>
+
+                            <div class="schedule-info">
+                                <h4>ریاضی</h4>
+                                <p>آقای احمدی · کلاس ۹/۲</p>
+                            </div>
+
+                            <span class="schedule-status current">در حال برگزاری</span>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <strong>۹:۱۵</strong>
+                                <span>۱۰:۱۵</span>
+                            </div>
+
+                            <div class="schedule-color science"></div>
+
+                            <div class="schedule-info">
+                                <h4>علوم</h4>
+                                <p>خانم رضایی · کلاس ۹/۲</p>
+                            </div>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <strong>۱۰:۳۰</strong>
+                                <span>۱۱:۳۰</span>
+                            </div>
+
+                            <div class="schedule-color persian"></div>
+
+                            <div class="schedule-info">
+                                <h4>فارسی</h4>
+                                <p>آقای کریمی · کلاس ۹/۲</p>
+                            </div>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <strong>۱۱:۴۵</strong>
+                                <span>۱۲:۴۵</span>
+                            </div>
+
+                            <div class="schedule-color english"></div>
+
+                            <div class="schedule-info">
+                                <h4>زبان انگلیسی</h4>
+                                <p>خانم محمدی · کلاس ۹/۲</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Assignments -->
+                <div class="dashboard-card assignments-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h3>تکالیف اخیر</h3>
+                            <p>تکالیفی که باید انجام بدی</p>
+                        </div>
+
+                        <a href="#" class="view-all">همه تکالیف</a>
+                    </div>
+
+                    <div class="assignment-list">
+
+                        <div class="assignment-item">
+                            <div class="assignment-icon assignment-math">∑</div>
+
+                            <div class="assignment-info">
+                                <h4>تمرین فصل سوم ریاضی</h4>
+                                <p>آقای احمدی</p>
+                                <span class="assignment-deadline">مهلت: فردا</span>
+                            </div>
+
+                            <span class="status-tag urgent">نزدیک</span>
+                        </div>
+
+
+                        <div class="assignment-item">
+                            <div class="assignment-icon assignment-science">⚗</div>
+
+                            <div class="assignment-info">
+                                <h4>گزارش آزمایش علوم</h4>
+                                <p>خانم رضایی</p>
+                                <span class="assignment-deadline">مهلت: ۳ روز دیگر</span>
+                            </div>
+
+                            <span class="status-tag pending">در انتظار</span>
+                        </div>
+
+
+                        <div class="assignment-item">
+                            <div class="assignment-icon assignment-persian">✎</div>
+
+                            <div class="assignment-info">
+                                <h4>خلاصه درس پنجم فارسی</h4>
+                                <p>آقای کریمی</p>
+                                <span class="assignment-deadline">مهلت: ۵ روز دیگر</span>
+                            </div>
+
+                            <span class="status-tag pending">در انتظار</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Bottom Section -->
+            <section class="dashboard-grid bottom-grid">
+
+                <!-- Grades -->
+                <div class="dashboard-card grades-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h3>آخرین نمرات</h3>
+                            <p>نتایج آزمون‌های اخیر</p>
+                        </div>
+
+                        <a href="#" class="view-all">تمام نمرات</a>
+                    </div>
+
+                    <div class="grades-list">
+
+                        <div class="grade-item">
+                            <div class="grade-subject">
+                                <div class="grade-subject-icon math">∑</div>
+                                <div>
+                                    <h4>ریاضی</h4>
+                                    <span>آزمون فصل ۳</span>
+                                </div>
+                            </div>
+
+                            <div class="grade-score good">
+                                ۱۹
+                                <small>از ۲۰</small>
+                            </div>
+                        </div>
+
+
+                        <div class="grade-item">
+                            <div class="grade-subject">
+                                <div class="grade-subject-icon science">⚗</div>
+                                <div>
+                                    <h4>علوم</h4>
+                                    <span>آزمون فصل ۲</span>
+                                </div>
+                            </div>
+
+                            <div class="grade-score good">
+                                ۱۸.۵
+                                <small>از ۲۰</small>
+                            </div>
+                        </div>
+
+
+                        <div class="grade-item">
+                            <div class="grade-subject">
+                                <div class="grade-subject-icon persian">✎</div>
+                                <div>
+                                    <h4>فارسی</h4>
+                                    <span>امتحان درس ۴</span>
+                                </div>
+                            </div>
+
+                            <div class="grade-score average">
+                                ۱۷
+                                <small>از ۲۰</small>
+                            </div>
+                        </div>
+
+
+                        <div class="grade-item">
+                            <div class="grade-subject">
+                                <div class="grade-subject-icon english">A</div>
+                                <div>
+                                    <h4>زبان انگلیسی</h4>
+                                    <span>آزمون لغات</span>
+                                </div>
+                            </div>
+
+                            <div class="grade-score good">
+                                ۲۰
+                                <small>از ۲۰</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Notifications -->
+                <div class="dashboard-card notifications-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h3>اعلان‌های اخیر</h3>
+                            <p>آخرین خبرها و اطلاعیه‌ها</p>
+                        </div>
+
+                        <a href="#" class="view-all">همه اعلان‌ها</a>
+                    </div>
+
+                    <div class="notification-list">
+
+                        <div class="notification-item">
+                            <div class="notification-icon green-notification">✓</div>
+
+                            <div class="notification-info">
+                                <h4>نمره جدید ثبت شد</h4>
+                                <p>نمره آزمون ریاضی شما ثبت شد.</p>
+                                <span>امروز · ۱۰:۳۰</span>
+                            </div>
+                        </div>
+
+
+                        <div class="notification-item">
+                            <div class="notification-icon blue-notification">▤</div>
+
+                            <div class="notification-info">
+                                <h4>تکلیف جدید</h4>
+                                <p>معلم علوم تکلیف جدیدی اضافه کرده است.</p>
+                                <span>امروز · ۹:۰۰</span>
+                            </div>
+                        </div>
+
+
+                        <div class="notification-item">
+                            <div class="notification-icon orange-notification">!</div>
+
+                            <div class="notification-info">
+                                <h4>یادآوری آزمون</h4>
+                                <p>آزمون زبان انگلیسی هفته آینده برگزار می‌شود.</p>
+                                <span>دیروز · ۱۴:۰۰</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <p>© 2026 SMART SCHOOL | تمامی حقوق محفوظ است.</p>
+                <span>ساخته شده برای یادگیری بهتر 🌱</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<script src="js/student.js"></script>
+
+</body>
+</html>

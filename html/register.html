@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت‌نام | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+
+<body>
+
+<div class="register-page">
+
+    <!-- Header -->
+    <header class="register-header">
+        <div class="container register-header-content">
+
+            <a href="index.html" class="logo">
+                <div class="logo-icon">SS</div>
+
+                <div class="logo-text">
+                    <h1>SMART SCHOOL</h1>
+                    <span>مدرسه هوشمند</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="register-back">
+                ← بازگشت به صفحه اصلی
+            </a>
+
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main class="register-main">
+
+        <div class="register-wrapper">
+
+            <div class="register-card">
+
+                <!-- Logo -->
+                <div class="register-logo">
+                    SS
+                </div>
+
+                <!-- Title -->
+                <h2 class="register-title">
+                    ایجاد حساب کاربری
+                </h2>
+
+                <p class="register-description">
+                    برای عضویت در SMART SCHOOL اطلاعات خود را وارد کنید
+                </p>
+
+                <!-- Form -->
+                <form class="register-form" action="#" method="post">
+
+                    <!-- Full Name -->
+                    <label for="fullname">
+                        نام و نام خانوادگی
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="نام کامل خود را وارد کنید"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <!-- Username -->
+                    <label for="username">
+                        نام کاربری
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="یک نام کاربری انتخاب کنید"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <!-- Password -->
+                    <label for="password">
+                        رمز عبور
+                    </label>
+
+                    <div class="register-password-box">
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="رمز عبور خود را وارد کنید"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="register-toggle-password"
+                            onclick="togglePassword('password', this)"
+                        >
+                            نمایش
+                        </button>
+
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <label for="confirm-password">
+                        تکرار رمز عبور
+                    </label>
+
+                    <div class="register-password-box">
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            placeholder="رمز عبور را دوباره وارد کنید"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="register-toggle-password"
+                            onclick="togglePassword('confirm-password', this)"
+                        >
+                            نمایش
+                        </button>
+
+                    </div>
+
+                    <!-- Role -->
+                    <label for="role">
+                        نوع حساب کاربری
+                    </label>
+
+                    <select id="role" name="role" required>
+                        <option value="">نقش خود را انتخاب کنید</option>
+                        <option value="student">دانش‌آموز</option>
+                        <option value="teacher">معلم</option>
+                        <option value="assistant">معاون</option>
+                        <option value="admin">مدیر</option>
+                    </select>
+
+                    <!-- School Code -->
+                    <label for="school-code">
+                        کد مدرسه
+                    </label>
+
+                    <input
+                        type="text"
+                        id="school-code"
+                        name="school-code"
+                        placeholder="کد ثبت‌نام مدرسه را وارد کنید"
+                        required
+                    >
+
+                    <!-- Terms -->
+                    <label class="register-terms">
+                        <input
+                            type="checkbox"
+                            name="terms"
+                            required
+                        >
+
+                        <span>
+                            قوانین و مقررات سامانه را می‌پذیرم.
+                        </span>
+                    </label>
+
+                    <!-- Submit -->
+                    <button type="submit" class="register-submit">
+                        ایجاد حساب کاربری
+                    </button>
+
+                </form>
+
+                <!-- Login Link -->
+                <div class="register-footer">
+                    قبلاً حساب کاربری ساخته‌اید؟
+                    <a href="login.html">وارد شوید</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="register-bottom">
+        © 2026 SMART SCHOOL | تمامی حقوق محفوظ است.
+    </footer>
+
+</div>
+
+<!-- Password Toggle -->
+<script>
+    function togglePassword(inputId, button) {
+        const input = document.getElementById(inputId);
+
+        if (input.type === "password") {
+            input.type = "text";
+            button.textContent = "مخفی";
+        } else {
+            input.type = "password";
+            button.textContent = "نمایش";
+        }
+    }
+</script>
+    <script src="../js/register.js"></script>
+
+</body>
+</html>

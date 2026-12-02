@@ -1,0 +1,680 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تکالیف من | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/assignments.css">
+</head>
+
+<body>
+
+<div class="student-dashboard">
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <!-- Brand -->
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <!-- Student Profile -->
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه نهم</span>
+            </div>
+        </div>
+
+        <!-- Menu -->
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="assignments.html" class="menu-item active">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">3</span>
+            </a>
+
+            <a href="../html/grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="../html/attendance.html" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="../html/exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <!-- Sidebar Help -->
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+
+                <div class="help-icon">?</div>
+
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+
+                <a href="#">ارتباط ←</a>
+
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+
+                <button class="menu-toggle" id="menuToggle">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>تکالیف من</h2>
+                    <p>تکالیف و فعالیت‌های درسی تو</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <strong>نام دانش‌آموز</strong>
+                        <span>دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =========================
+             PAGE CONTENT
+        ========================== -->
+
+        <div class="dashboard-content">
+
+            <!-- Page Heading -->
+            <section class="page-heading">
+
+                <div class="page-heading-text">
+                    <span class="page-label">بخش آموزشی</span>
+
+                    <h1>تکالیف من 📝</h1>
+
+                    <p>
+                        اینجا می‌تونی تکالیف درسی، مهلت تحویل
+                        و وضعیت انجام آن‌ها رو مشاهده کنی.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 ASSIGNMENT STATS
+            ========================== -->
+
+            <section class="assignment-stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon blue-icon">▤</div>
+                        <span class="stat-caption">کل تکالیف</span>
+                    </div>
+
+                    <h2 data-field="total-assignments">
+                        ۵
+                    </h2>
+
+                    <div class="stat-footer">
+                        <span>تکلیف ثبت‌شده</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon orange-icon">◷</div>
+                        <span class="stat-caption">انجام‌نشده</span>
+                    </div>
+
+                    <h2 data-field="pending-assignments">
+                        ۳
+                    </h2>
+
+                    <div class="stat-footer">
+                        <span class="stat-warning">
+                            نیازمند انجام
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon green-icon">✓</div>
+                        <span class="stat-caption">انجام‌شده</span>
+                    </div>
+
+                    <h2 data-field="completed-assignments">
+                        ۲
+                    </h2>
+
+                    <div class="stat-footer">
+                        <span class="stat-positive">
+                            آفرین به تلاش تو!
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon purple-icon">⌛</div>
+                        <span class="stat-caption">نزدیک به مهلت</span>
+                    </div>
+
+                    <h2 data-field="urgent-assignments">
+                        ۱
+                    </h2>
+
+                    <div class="stat-footer">
+                        <span>نیازمند توجه</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 ASSIGNMENT SECTION
+            ========================== -->
+
+            <section class="dashboard-card assignments-main-card">
+
+                <!-- Section Header -->
+                <div class="card-header">
+
+                    <div>
+                        <h3>لیست تکالیف</h3>
+                        <p>تکالیف ثبت‌شده توسط معلمان</p>
+                    </div>
+
+                    <span class="assignment-count">
+                        ۵ تکلیف
+                    </span>
+
+                </div>
+
+
+                <!-- Filters -->
+                <div class="assignment-filters">
+
+                    <button class="filter-button active"
+                            type="button"
+                            data-filter="all">
+                        همه تکالیف
+                    </button>
+
+                    <button class="filter-button"
+                            type="button"
+                            data-filter="pending">
+                        انجام‌نشده
+                    </button>
+
+                    <button class="filter-button"
+                            type="button"
+                            data-filter="completed">
+                        انجام‌شده
+                    </button>
+
+                </div>
+
+
+                <!-- Assignment List -->
+                <div class="assignment-list"
+                     id="assignmentList">
+
+
+                    <!-- Assignment 1 -->
+                    <article class="assignment-item"
+                             data-assignment-id=""
+                             data-subject="math"
+                             data-status="pending">
+
+                        <div class="assignment-icon assignment-math">
+                            ∑
+                        </div>
+
+                        <div class="assignment-info">
+
+                            <div class="assignment-title-row">
+                                <h4 data-field="title">
+                                    تمرین فصل سوم ریاضی
+                                </h4>
+
+                                <span class="status-tag urgent">
+                                    نزدیک به مهلت
+                                </span>
+                            </div>
+
+                            <p class="assignment-description"
+                               data-field="description">
+                                تمرین‌های صفحه ۴۲، سؤال‌های ۱ تا ۱۰ حل شوند.
+                            </p>
+
+                            <div class="assignment-meta">
+
+                                <span class="assignment-teacher">
+                                    <span>👨‍🏫</span>
+                                    آقای احمدی
+                                </span>
+
+                                <span class="assignment-subject">
+                                    <span>📚</span>
+                                    ریاضی
+                                </span>
+
+                                <span class="assignment-deadline urgent-deadline">
+                                    <span>◷</span>
+                                    مهلت: فردا
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="assignment-actions">
+
+                            <a href="#"
+                               class="assignment-button">
+                                مشاهده تکلیف
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Assignment 2 -->
+                    <article class="assignment-item"
+                             data-assignment-id=""
+                             data-subject="science"
+                             data-status="pending">
+
+                        <div class="assignment-icon assignment-science">
+                            ⚗
+                        </div>
+
+                        <div class="assignment-info">
+
+                            <div class="assignment-title-row">
+                                <h4 data-field="title">
+                                    گزارش آزمایش علوم
+                                </h4>
+
+                                <span class="status-tag pending">
+                                    انجام‌نشده
+                                </span>
+                            </div>
+
+                            <p class="assignment-description"
+                               data-field="description">
+                                گزارش آزمایش فصل دوم را بنویس و
+                                نتیجه‌گیری خود را توضیح بده.
+                            </p>
+
+                            <div class="assignment-meta">
+
+                                <span class="assignment-teacher">
+                                    <span>👩‍🏫</span>
+                                    خانم رضایی
+                                </span>
+
+                                <span class="assignment-subject">
+                                    <span>📚</span>
+                                    علوم
+                                </span>
+
+                                <span class="assignment-deadline">
+                                    <span>◷</span>
+                                    مهلت: ۳ روز دیگر
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="assignment-actions">
+
+                            <a href="#"
+                               class="assignment-button">
+                                مشاهده تکلیف
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Assignment 3 -->
+                    <article class="assignment-item"
+                             data-assignment-id=""
+                             data-subject="persian"
+                             data-status="pending">
+
+                        <div class="assignment-icon assignment-persian">
+                            ✎
+                        </div>
+
+                        <div class="assignment-info">
+
+                            <div class="assignment-title-row">
+                                <h4 data-field="title">
+                                    خلاصه درس پنجم فارسی
+                                </h4>
+
+                                <span class="status-tag pending">
+                                    انجام‌نشده
+                                </span>
+                            </div>
+
+                            <p class="assignment-description"
+                               data-field="description">
+                                خلاصه درس پنجم را در دفتر فارسی بنویس.
+                            </p>
+
+                            <div class="assignment-meta">
+
+                                <span class="assignment-teacher">
+                                    <span>👨‍🏫</span>
+                                    آقای کریمی
+                                </span>
+
+                                <span class="assignment-subject">
+                                    <span>📚</span>
+                                    فارسی
+                                </span>
+
+                                <span class="assignment-deadline">
+                                    <span>◷</span>
+                                    مهلت: ۵ روز دیگر
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="assignment-actions">
+
+                            <a href="#"
+                               class="assignment-button">
+                                مشاهده تکلیف
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Assignment 4 -->
+                    <article class="assignment-item completed-item"
+                             data-assignment-id=""
+                             data-subject="english"
+                             data-status="completed">
+
+                        <div class="assignment-icon assignment-english">
+                            A
+                        </div>
+
+                        <div class="assignment-info">
+
+                            <div class="assignment-title-row">
+                                <h4 data-field="title">
+                                    تمرین لغات زبان انگلیسی
+                                </h4>
+
+                                <span class="status-tag completed">
+                                    انجام‌شده
+                                </span>
+                            </div>
+
+                            <p class="assignment-description"
+                               data-field="description">
+                                لغات درس چهارم را مرور و در دفتر بنویس.
+                            </p>
+
+                            <div class="assignment-meta">
+
+                                <span class="assignment-teacher">
+                                    <span>👩‍🏫</span>
+                                    خانم محمدی
+                                </span>
+
+                                <span class="assignment-subject">
+                                    <span>📚</span>
+                                    زبان انگلیسی
+                                </span>
+
+                                <span class="assignment-deadline">
+                                    <span>✓</span>
+                                    تکمیل شده
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="assignment-actions">
+
+                            <a href="#"
+                               class="assignment-button completed-button">
+                                مشاهده تکلیف
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Assignment 5 -->
+                    <article class="assignment-item completed-item"
+                             data-assignment-id=""
+                             data-subject="social"
+                             data-status="completed">
+
+                        <div class="assignment-icon assignment-social">
+                            ◈
+                        </div>
+
+                        <div class="assignment-info">
+
+                            <div class="assignment-title-row">
+                                <h4 data-field="title">
+                                    تحقیق مطالعات اجتماعی
+                                </h4>
+
+                                <span class="status-tag completed">
+                                    انجام‌شده
+                                </span>
+                            </div>
+
+                            <p class="assignment-description"
+                               data-field="description">
+                                درباره یکی از آثار تاریخی ایران تحقیق کوتاهی بنویس.
+                            </p>
+
+                            <div class="assignment-meta">
+
+                                <span class="assignment-teacher">
+                                    <span>👨‍🏫</span>
+                                    آقای موسوی
+                                </span>
+
+                                <span class="assignment-subject">
+                                    <span>📚</span>
+                                    مطالعات اجتماعی
+                                </span>
+
+                                <span class="assignment-deadline">
+                                    <span>✓</span>
+                                    تکمیل شده
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="assignment-actions">
+
+                            <a href="#"
+                               class="assignment-button completed-button">
+                                مشاهده تکلیف
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- Empty State -->
+                <div class="assignment-empty-state"
+                     hidden>
+
+                    <div class="empty-icon">📝</div>
+
+                    <h3>تکلیفی پیدا نشد</h3>
+
+                    <p>
+                        در این قسمت هنوز تکلیفی ثبت نشده است.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 REMINDER
+            ========================== -->
+
+            <section class="assignment-reminder">
+
+                <div class="reminder-icon">
+                    💡
+                </div>
+
+                <div class="reminder-content">
+
+                    <h3>یادت نره!</h3>
+
+                    <p>
+                        تکالیفت رو به موقع انجام بده تا چیزی
+                        از برنامه درسی عقب نمونه.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

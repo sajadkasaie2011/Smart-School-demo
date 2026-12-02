@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>حضور و غیاب | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/attendance.css">
+</head>
+
+<body>
+
+<div class="student-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه نهم</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="./student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="./schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="./assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">0</span>
+            </a>
+
+            <a href="./grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="./attendance.html" class="menu-item active">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="./exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+
+                <a href="#">ارتباط ←</a>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+                <div>
+                    <h2>حضور و غیاب</h2>
+                    <p>گزارش وضعیت حضور شما در کلاس‌ها</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <strong>نام دانش‌آموز</strong>
+                        <span>دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Content -->
+        <div class="dashboard-content attendance-content">
+
+            <!-- Page Header -->
+            <section class="attendance-page-header">
+
+                <div class="attendance-heading">
+                    <div class="attendance-header-icon">◷</div>
+
+                    <div>
+                        <span class="attendance-label">گزارش آموزشی</span>
+                        <h1>حضور و غیاب من</h1>
+                        <p>
+                            وضعیت حضور، غیبت و تأخیرهای خودت رو بررسی کن.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="attendance-date">
+                    <span>▣</span>
+                    <div>
+                        <strong>سال تحصیلی ۱۴۰۵ - ۱۴۰۶</strong>
+                        <small>نیمسال اول</small>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Attendance Statistics -->
+            <section class="attendance-stats-grid">
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <div class="attendance-stat-icon blue-icon">▤</div>
+                        <span class="attendance-stat-caption">کل جلسات</span>
+                    </div>
+
+                    <h2>۱۲۰ <small>جلسه</small></h2>
+
+                    <div class="attendance-stat-footer">
+                        <span>جلسات برگزار شده</span>
+                    </div>
+                </div>
+
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <div class="attendance-stat-icon green-icon">✓</div>
+                        <span class="attendance-stat-caption">حضور</span>
+                    </div>
+
+                    <h2>۱۰۸ <small>جلسه</small></h2>
+
+                    <div class="attendance-stat-footer">
+                        <span class="attendance-positive">حضور ثبت‌شده</span>
+                    </div>
+                </div>
+
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <div class="attendance-stat-icon red-icon">×</div>
+                        <span class="attendance-stat-caption">غیبت</span>
+                    </div>
+
+                    <h2>۷ <small>جلسه</small></h2>
+
+                    <div class="attendance-stat-footer">
+                        <span class="attendance-negative">غیبت ثبت‌شده</span>
+                    </div>
+                </div>
+
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <div class="attendance-stat-icon orange-icon">◷</div>
+                        <span class="attendance-stat-caption">تأخیر</span>
+                    </div>
+
+                    <h2>۵ <small>جلسه</small></h2>
+
+                    <div class="attendance-stat-footer">
+                        <span>تأخیر ثبت‌شده</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Attendance Overview -->
+            <section class="attendance-overview-card">
+
+                <div class="attendance-overview-header">
+                    <div>
+                        <h3>میزان حضور در کلاس‌ها</h3>
+                        <p>درصد حضور شما در جلسات برگزار شده</p>
+                    </div>
+
+                    <div class="attendance-rate">
+                        <strong>۹۰٪</strong>
+                        <span>نرخ حضور</span>
+                    </div>
+                </div>
+
+                <div class="attendance-progress">
+                    <div class="attendance-progress-bar"></div>
+                </div>
+
+                <div class="attendance-progress-footer">
+                    <span>۱۰۸ جلسه حضور</span>
+                    <span>۱۲۰ جلسه برگزار شده</span>
+                </div>
+
+            </section>
+
+
+            <!-- Attendance History -->
+            <section class="dashboard-card attendance-history-card">
+
+                <div class="card-header">
+                    <div>
+                        <h3>تاریخچه حضور و غیاب</h3>
+                        <p>آخرین وضعیت حضور تو در کلاس‌ها</p>
+                    </div>
+
+                    <a href="#" class="view-all">مشاهده همه</a>
+                </div>
+
+
+                <div class="attendance-table-wrapper">
+
+                    <table class="attendance-table">
+
+                        <thead>
+                            <tr>
+                                <th>تاریخ</th>
+                                <th>درس</th>
+                                <th>دبیر</th>
+                                <th>ساعت کلاس</th>
+                                <th>وضعیت</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>۱۴۰۵/۰۸/۲۸</td>
+
+                                <td>
+                                    <div class="attendance-subject">
+                                        <span class="attendance-subject-dot math-dot"></span>
+                                        ریاضی
+                                    </div>
+                                </td>
+
+                                <td>آقای احمدی</td>
+                                <td>۸:۰۰ - ۹:۰۰</td>
+
+                                <td>
+                                    <span class="attendance-status present">
+                                        ✓ حاضر
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>۱۴۰۵/۰۸/۲۷</td>
+
+                                <td>
+                                    <div class="attendance-subject">
+                                        <span class="attendance-subject-dot science-dot"></span>
+                                        علوم
+                                    </div>
+                                </td>
+
+                                <td>خانم رضایی</td>
+                                <td>۹:۱۵ - ۱۰:۱۵</td>
+
+                                <td>
+                                    <span class="attendance-status late">
+                                        ◷ تأخیر
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>۱۴۰۵/۰۸/۲۶</td>
+
+                                <td>
+                                    <div class="attendance-subject">
+                                        <span class="attendance-subject-dot english-dot"></span>
+                                        زبان انگلیسی
+                                    </div>
+                                </td>
+
+                                <td>خانم محمدی</td>
+                                <td>۱۰:۳۰ - ۱۱:۳۰</td>
+
+                                <td>
+                                    <span class="attendance-status absent">
+                                        × غایب
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>۱۴۰۵/۰۸/۲۵</td>
+
+                                <td>
+                                    <div class="attendance-subject">
+                                        <span class="attendance-subject-dot persian-dot"></span>
+                                        فارسی
+                                    </div>
+                                </td>
+
+                                <td>آقای کریمی</td>
+                                <td>۸:۰۰ - ۹:۰۰</td>
+
+                                <td>
+                                    <span class="attendance-status present">
+                                        ✓ حاضر
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>۱۴۰۵/۰۸/۲۴</td>
+
+                                <td>
+                                    <div class="attendance-subject">
+                                        <span class="attendance-subject-dot physics-dot"></span>
+                                        فیزیک
+                                    </div>
+                                </td>
+
+                                <td>آقای حسینی</td>
+                                <td>۹:۱۵ - ۱۰:۱۵</td>
+
+                                <td>
+                                    <span class="attendance-status present">
+                                        ✓ حاضر
+                                    </span>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td>۱۴۰۵/۰۸/۲۳</td>
+
+                                <td>
+                                    <div class="attendance-subject">
+                                        <span class="attendance-subject-dot chemistry-dot"></span>
+                                        شیمی
+                                    </div>
+                                </td>
+
+                                <td>خانم مرادی</td>
+                                <td>۱۰:۳۰ - ۱۱:۳۰</td>
+
+                                <td>
+                                    <span class="attendance-status absent">
+                                        × غایب
+                                    </span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- Attendance Notice -->
+            <section class="dashboard-card attendance-notice">
+
+                <div class="attendance-notice-icon">!</div>
+
+                <div class="attendance-notice-content">
+                    <h3>نکته مهم</h3>
+
+                    <p>
+                        در صورت مشاهده هرگونه مغایرت در وضعیت حضور و غیاب،
+                        می‌تونی موضوع رو با مسئول مدرسه یا دبیر مربوطه
+                        در میان بگذاری.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <p>© 2026 SMART SCHOOL | تمامی حقوق محفوظ است.</p>
+                <span>ساخته شده برای یادگیری بهتر 🌱</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+<script src="../js/student.js"></script>
+
+</body>
+</html>

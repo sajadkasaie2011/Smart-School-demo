@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پیام‌ها | SMART SCHOOL</title>
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/messages.css">
+</head>
+<body>
+
+<div class="student-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>پنل دانش‌آموز</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+            <div class="profile-info">
+                <h3>دانش‌آموز</h3>
+                <span>پایه تحصیلی</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="./student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="./schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="./assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">0</span>
+            </a>
+
+            <a href="./grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="./attendance.html" class="menu-item active">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="./exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+                <div class="help-text">
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>ما اینجا هستیم تا کمکت کنیم.</p>
+                    <a href="#">ارتباط با پشتیبانی</a>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+                <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
+                    ☰
+                </button>
+
+                <div class="topbar-title">
+                    <h1>پیام‌ها</h1>
+                    <p>مدیریت پیام‌ها و ارتباط با مدرسه</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button" aria-label="اعلان‌ها">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <span class="user-name">دانش‌آموز</span>
+                        <span class="user-role">دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Messages Content -->
+        <section class="dashboard-content messages-content">
+
+            <!-- Page Heading -->
+            <div class="messages-page-header">
+                <div>
+                    <h2>صندوق پیام‌ها</h2>
+                    <p>پیام‌های دریافتی و گفتگوهای خود را مدیریت کن.</p>
+                </div>
+
+                <button class="new-message-btn" id="newMessageBtn">
+                    <span>＋</span>
+                    پیام جدید
+                </button>
+            </div>
+
+            <!-- Message Stats -->
+            <div class="messages-stats-grid">
+
+                <div class="message-stat-card">
+                    <div class="message-stat-icon">✉</div>
+                    <div class="message-stat-info">
+                        <span>همه پیام‌ها</span>
+                        <h3>۱۲</h3>
+                    </div>
+                </div>
+
+                <div class="message-stat-card">
+                    <div class="message-stat-icon unread-icon">●</div>
+                    <div class="message-stat-info">
+                        <span>خوانده نشده</span>
+                        <h3>۲</h3>
+                    </div>
+                </div>
+
+                <div class="message-stat-card">
+                    <div class="message-stat-icon sent-icon">↗</div>
+                    <div class="message-stat-info">
+                        <span>ارسال شده</span>
+                        <h3>۴</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Messages Layout -->
+            <div class="messages-layout">
+
+                <!-- Messages List -->
+                <div class="messages-list-card">
+
+                    <div class="messages-list-header">
+                        <h3>گفتگوها</h3>
+                    </div>
+
+                    <!-- Tabs -->
+                    <div class="messages-tabs">
+                        <button class="message-tab active" data-tab="all">
+                            همه
+                        </button>
+
+                        <button class="message-tab" data-tab="unread">
+                            خوانده نشده
+                        </button>
+
+                        <button class="message-tab" data-tab="sent">
+                            ارسال شده
+                        </button>
+                    </div>
+
+                    <!-- Search -->
+                    <div class="messages-search">
+                        <span class="search-icon">⌕</span>
+                        <input
+                            type="text"
+                            id="messageSearch"
+                            placeholder="جستجو در پیام‌ها..."
+                        >
+                    </div>
+
+                    <!-- List -->
+                    <div class="messages-list" id="messagesList">
+
+                        <div class="message-item active unread"
+                             data-message="1"
+                             data-category="unread">
+
+                            <div class="message-avatar teacher-avatar">
+                                م
+                            </div>
+
+                            <div class="message-item-content">
+                                <div class="message-item-top">
+                                    <h4>خانم محمدی</h4>
+                                    <span class="message-time">۱۰:۳۰</span>
+                                </div>
+
+                                <h5>یادآوری تکالیف ریاضی</h5>
+
+                                <p>
+                                    لطفاً تکالیف جلسه گذشته را تا فردا تکمیل کنید.
+                                </p>
+
+                                <span class="message-unread-dot"></span>
+                            </div>
+
+                        </div>
+
+                        <div class="message-item unread"
+                             data-message="2"
+                             data-category="unread">
+
+                            <div class="message-avatar admin-avatar">
+                                ا
+                            </div>
+
+                            <div class="message-item-content">
+                                <div class="message-item-top">
+                                    <h4>مدیریت مدرسه</h4>
+                                    <span class="message-time">دیروز</span>
+                                </div>
+
+                                <h5>اطلاعیه برنامه امتحانات</h5>
+
+                                <p>
+                                    برنامه امتحانات میان‌ترم در سامانه قرار گرفت.
+                                </p>
+
+                                <span class="message-unread-dot"></span>
+                            </div>
+
+                        </div>
+
+                        <div class="message-item"
+                             data-message="3"
+                             data-category="all">
+
+                            <div class="message-avatar teacher-avatar">
+                                ع
+                            </div>
+
+                            <div class="message-item-content">
+                                <div class="message-item-top">
+                                    <h4>آقای احمدی</h4>
+                                    <span class="message-time">۲ روز پیش</span>
+                                </div>
+
+                                <h5>نتیجه آزمون علوم</h5>
+
+                                <p>
+                                    نتیجه آزمون علوم شما ثبت شده است.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="message-item"
+                             data-message="4"
+                             data-category="all">
+
+                            <div class="message-avatar counselor-avatar">
+                                ن
+                            </div>
+
+                            <div class="message-item-content">
+                                <div class="message-item-top">
+                                    <h4>مشاور مدرسه</h4>
+                                    <span class="message-time">۳ روز پیش</span>
+                                </div>
+
+                                <h5>جلسه مشاوره</h5>
+
+                                <p>
+                                    برای هماهنگی جلسه مشاوره اطلاع دهید.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="message-item"
+                             data-message="5"
+                             data-category="all">
+
+                            <div class="message-avatar teacher-avatar">
+                                ف
+                            </div>
+
+                            <div class="message-item-content">
+                                <div class="message-item-top">
+                                    <h4>خانم رضایی</h4>
+                                    <span class="message-time">۵ روز پیش</span>
+                                </div>
+
+                                <h5>تمرین زبان انگلیسی</h5>
+
+                                <p>
+                                    تمرین‌های درس جدید را مرور کنید.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Message Detail -->
+                <div class="message-detail-card" id="messageDetail">
+
+                    <div class="message-detail-header">
+
+                        <div class="message-detail-sender">
+                            <div class="message-avatar teacher-avatar">
+                                م
+                            </div>
+
+                            <div>
+                                <h3 id="detailSender">خانم محمدی</h3>
+                                <span id="detailRole">دبیر ریاضی</span>
+                            </div>
+                        </div>
+
+                        <div class="message-detail-actions">
+                            <button class="message-action-btn"
+                                    title="بایگانی">
+                                ▣
+                            </button>
+
+                            <button class="message-action-btn"
+                                    title="حذف">
+                                🗑
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="message-detail-subject">
+                        <span class="subject-label">موضوع:</span>
+                        <h3 id="detailSubject">یادآوری تکالیف ریاضی</h3>
+                    </div>
+
+                    <div class="message-detail-meta">
+                        <span>فرستنده: خانم محمدی</span>
+                        <span>امروز، ساعت ۱۰:۳۰</span>
+                    </div>
+
+                    <div class="message-detail-body" id="detailBody">
+
+                        <p>دانش‌آموز عزیز، سلام.</p>
+
+                        <p>
+                            لطفاً تکالیف جلسه گذشته درس ریاضی را تا فردا
+                            تکمیل کرده و همراه خود به کلاس بیاورید.
+                        </p>
+
+                        <p>
+                            در صورت وجود هرگونه سؤال درباره تمرین‌ها،
+                            می‌توانید از طریق همین بخش پیام ارسال کنید.
+                        </p>
+
+                        <p>موفق باشید.</p>
+
+                        <p class="message-signature">
+                            خانم محمدی<br>
+                            دبیر ریاضی
+                        </p>
+
+                    </div>
+
+                    <!-- Reply -->
+                    <div class="message-reply-section">
+
+                        <h4>پاسخ به پیام</h4>
+
+                        <textarea
+                            id="replyInput"
+                            placeholder="پیام خود را بنویسید..."
+                            rows="4"
+                        ></textarea>
+
+                        <div class="reply-actions">
+                            <button class="reply-attach-btn">
+                                📎 پیوست فایل
+                            </button>
+
+                            <button class="reply-send-btn" id="replySendBtn">
+                                ارسال پاسخ
+                                <span>➤</span>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Notice -->
+            <div class="messages-notice">
+                <span class="notice-icon">ℹ</span>
+
+                <p>
+                    پیام‌های مدرسه را به‌صورت مرتب بررسی کن تا از اطلاعیه‌ها،
+                    تکالیف و برنامه‌های آموزشی باخبر باشی.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>© ۱۴۰۴ SMART SCHOOL - تمامی حقوق محفوظ است.</p>
+            <span>نسخه ۱.۰</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!-- Script -->
+<script src="../js/student.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,590 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تنظیمات | SMART SCHOOL</title>
+
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/settings.css">
+</head>
+
+<body>
+
+<div class="student-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">د</div>
+
+            <div class="profile-info">
+                <h3>نام دانش‌آموز</h3>
+                <span>دانش‌آموز پایه نهم</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+
+            <a href="./student.html" class="menu-item">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="./schedule.html" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>برنامه کلاسی</span>
+            </a>
+
+            <a href="./assignments.html" class="menu-item">
+                <span class="menu-icon">✎</span>
+                <span>تکالیف</span>
+                <span class="menu-badge">0</span>
+            </a>
+
+            <a href="../html/grades.html" class="menu-item">
+                <span class="menu-icon">★</span>
+                <span>نمرات من</span>
+            </a>
+
+            <a href="../html/attendance.html" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="../html/exams.html" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>آزمون‌ها</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+
+            <a href="./messages.html" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>پیام‌ها</span>
+                <span class="menu-badge">2</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+
+            <a href="./settings.html" class="menu-item active">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="login.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+
+                <a href="#">ارتباط ←</a>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-right">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+                <div>
+                    <h2>تنظیمات حساب کاربری</h2>
+                    <p>مدیریت اطلاعات و تنظیمات حساب خودت</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+
+                <button class="icon-button notification-button">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="topbar-avatar">د</div>
+
+                    <div class="topbar-user-info">
+                        <strong>نام دانش‌آموز</strong>
+                        <span>دانش‌آموز</span>
+                    </div>
+
+                    <span class="dropdown-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Content -->
+        <div class="dashboard-content settings-content">
+
+            <!-- Page Header -->
+            <section class="settings-page-header">
+
+                <div class="settings-heading">
+                    <div class="settings-header-icon">⚙</div>
+
+                    <div>
+                        <h1>تنظیمات</h1>
+                        <p>
+                            اطلاعات حساب کاربری، اعلان‌ها و ظاهر پنل خودت را مدیریت کن.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Settings Layout -->
+            <section class="settings-layout">
+
+                <!-- Settings Navigation -->
+                <div class="dashboard-card settings-navigation-card">
+
+                    <div class="settings-nav-title">
+                        <h3>دسته‌بندی تنظیمات</h3>
+                        <p>بخش موردنظر خودت را انتخاب کن</p>
+                    </div>
+
+                    <a href="#profileSettings" class="settings-nav-item active">
+                        <span class="settings-nav-icon">♙</span>
+                        <span>اطلاعات شخصی</span>
+                    </a>
+
+                    <a href="#notificationSettings" class="settings-nav-item">
+                        <span class="settings-nav-icon">♧</span>
+                        <span>اعلان‌ها</span>
+                    </a>
+
+                    <a href="#securitySettings" class="settings-nav-item">
+                        <span class="settings-nav-icon">♢</span>
+                        <span>امنیت حساب</span>
+                    </a>
+
+                    <a href="#appearanceSettings" class="settings-nav-item">
+                        <span class="settings-nav-icon">◐</span>
+                        <span>ظاهر پنل</span>
+                    </a>
+
+                </div>
+
+
+                <!-- Settings Main -->
+                <div class="settings-main">
+
+
+                    <!-- Profile Settings -->
+                    <section class="dashboard-card settings-section"
+                             id="profileSettings">
+
+                        <div class="settings-section-header">
+                            <div>
+                                <h3>اطلاعات شخصی</h3>
+                                <p>اطلاعات حساب دانش‌آموزی خودت را مشاهده و ویرایش کن.</p>
+                            </div>
+
+                            <span class="settings-section-icon">♙</span>
+                        </div>
+
+                        <div class="settings-profile-box">
+
+                            <div class="settings-profile-avatar">
+                                د
+                            </div>
+
+                            <div class="settings-profile-info">
+                                <h4>نام دانش‌آموز</h4>
+                                <p>دانش‌آموز پایه نهم · کلاس ۹/۲</p>
+                            </div>
+
+                            <span class="settings-profile-badge">
+                                حساب دانش‌آموزی
+                            </span>
+
+                        </div>
+
+                        <form class="settings-form">
+
+                            <div class="settings-form-grid">
+
+                                <div class="settings-form-group">
+                                    <label for="studentName">نام و نام خانوادگی</label>
+                                    <input
+                                        type="text"
+                                        id="studentName"
+                                        value="نام دانش‌آموز"
+                                        placeholder="نام و نام خانوادگی"
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="studentCode">شماره دانش‌آموزی</label>
+                                    <input
+                                        type="text"
+                                        id="studentCode"
+                                        value="14050201"
+                                        readonly
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="studentEmail">ایمیل</label>
+                                    <input
+                                        type="email"
+                                        id="studentEmail"
+                                        placeholder="example@email.com"
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="studentPhone">شماره تماس</label>
+                                    <input
+                                        type="tel"
+                                        id="studentPhone"
+                                        placeholder="شماره تماس"
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="studentGrade">پایه تحصیلی</label>
+                                    <input
+                                        type="text"
+                                        id="studentGrade"
+                                        value="پایه نهم"
+                                        readonly
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="studentClass">کلاس</label>
+                                    <input
+                                        type="text"
+                                        id="studentClass"
+                                        value="۹/۲"
+                                        readonly
+                                    >
+                                </div>
+
+                            </div>
+
+                            <div class="settings-form-footer">
+                                <button type="button" class="settings-save-button">
+                                    ذخیره تغییرات
+                                </button>
+                            </div>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- Notification Settings -->
+                    <section class="dashboard-card settings-section"
+                             id="notificationSettings">
+
+                        <div class="settings-section-header">
+                            <div>
+                                <h3>تنظیمات اعلان‌ها</h3>
+                                <p>مشخص کن چه اطلاعیه‌هایی برایت نمایش داده شوند.</p>
+                            </div>
+
+                            <span class="settings-section-icon">♧</span>
+                        </div>
+
+
+                        <div class="settings-options-list">
+
+                            <div class="settings-option-item">
+                                <div class="settings-option-info">
+                                    <h4>اعلان تکالیف جدید</h4>
+                                    <p>هنگام ثبت تکلیف جدید توسط معلم اطلاع‌رسانی شود.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-switch-slider"></span>
+                                </label>
+                            </div>
+
+
+                            <div class="settings-option-item">
+                                <div class="settings-option-info">
+                                    <h4>اعلان نمرات</h4>
+                                    <p>هنگام ثبت نمره جدید اطلاع‌رسانی شود.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-switch-slider"></span>
+                                </label>
+                            </div>
+
+
+                            <div class="settings-option-item">
+                                <div class="settings-option-info">
+                                    <h4>یادآوری آزمون‌ها</h4>
+                                    <p>قبل از برگزاری آزمون‌ها یادآوری دریافت کن.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-switch-slider"></span>
+                                </label>
+                            </div>
+
+
+                            <div class="settings-option-item">
+                                <div class="settings-option-info">
+                                    <h4>اعلان پیام‌ها</h4>
+                                    <p>از دریافت پیام جدید مطلع شو.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-switch-slider"></span>
+                                </label>
+                            </div>
+
+
+                            <div class="settings-option-item">
+                                <div class="settings-option-info">
+                                    <h4>اطلاعیه‌های مدرسه</h4>
+                                    <p>اطلاعیه‌ها و اخبار مهم مدرسه را دریافت کن.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-switch-slider"></span>
+                                </label>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Security Settings -->
+                    <section class="dashboard-card settings-section"
+                             id="securitySettings">
+
+                        <div class="settings-section-header">
+                            <div>
+                                <h3>امنیت حساب</h3>
+                                <p>برای حفظ امنیت حساب کاربری خود رمز عبورت را مدیریت کن.</p>
+                            </div>
+
+                            <span class="settings-section-icon">♢</span>
+                        </div>
+
+
+                        <form class="settings-form">
+
+                            <div class="settings-form-grid">
+
+                                <div class="settings-form-group">
+                                    <label for="currentPassword">رمز عبور فعلی</label>
+                                    <input
+                                        type="password"
+                                        id="currentPassword"
+                                        placeholder="رمز عبور فعلی"
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="newPassword">رمز عبور جدید</label>
+                                    <input
+                                        type="password"
+                                        id="newPassword"
+                                        placeholder="رمز عبور جدید"
+                                    >
+                                </div>
+
+                                <div class="settings-form-group">
+                                    <label for="confirmPassword">تکرار رمز عبور جدید</label>
+                                    <input
+                                        type="password"
+                                        id="confirmPassword"
+                                        placeholder="تکرار رمز عبور جدید"
+                                    >
+                                </div>
+
+                            </div>
+
+
+                            <div class="settings-security-note">
+                                <span class="settings-security-icon">ⓘ</span>
+
+                                <p>
+                                    برای امنیت بیشتر، از رمز عبور قوی استفاده کن
+                                    و آن را در اختیار دیگران قرار نده.
+                                </p>
+                            </div>
+
+
+                            <div class="settings-form-footer">
+                                <button type="button" class="settings-save-button">
+                                    تغییر رمز عبور
+                                </button>
+                            </div>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- Appearance Settings -->
+                    <section class="dashboard-card settings-section"
+                             id="appearanceSettings">
+
+                        <div class="settings-section-header">
+                            <div>
+                                <h3>ظاهر پنل</h3>
+                                <p>ظاهر مورد علاقه خودت را برای پنل انتخاب کن.</p>
+                            </div>
+
+                            <span class="settings-section-icon">◐</span>
+                        </div>
+
+
+                        <div class="settings-appearance-options">
+
+                            <label class="settings-appearance-option active">
+
+                                <input
+                                    type="radio"
+                                    name="appearance"
+                                    value="light"
+                                    checked
+                                >
+
+                                <div class="appearance-preview light-preview">
+                                    <div class="preview-sidebar"></div>
+                                    <div class="preview-content">
+                                        <div class="preview-header"></div>
+                                        <div class="preview-card"></div>
+                                        <div class="preview-card"></div>
+                                    </div>
+                                </div>
+
+                                <div class="settings-appearance-label">
+                                    <span>☀</span>
+                                    <strong>حالت روشن</strong>
+                                </div>
+
+                            </label>
+
+
+                            <label class="settings-appearance-option">
+
+                                <input
+                                    type="radio"
+                                    name="appearance"
+                                    value="dark"
+                                >
+
+                                <div class="appearance-preview dark-preview">
+                                    <div class="preview-sidebar"></div>
+                                    <div class="preview-content">
+                                        <div class="preview-header"></div>
+                                        <div class="preview-card"></div>
+                                        <div class="preview-card"></div>
+                                    </div>
+                                </div>
+
+                                <div class="settings-appearance-label">
+                                    <span>☾</span>
+                                    <strong>حالت تاریک</strong>
+                                </div>
+
+                            </label>
+
+                        </div>
+
+
+                        <div class="settings-form-footer">
+                            <button type="button" class="settings-save-button">
+                                ذخیره تنظیمات ظاهری
+                            </button>
+                        </div>
+
+                    </section>
+
+
+                    <!-- Settings Notice -->
+                    <div class="dashboard-card settings-notice">
+
+                        <div class="settings-notice-icon">ⓘ</div>
+
+                        <div class="settings-notice-content">
+                            <h4>توجه</h4>
+
+                            <p>
+                                برخی اطلاعات مانند شماره دانش‌آموزی و پایه تحصیلی
+                                توسط مدرسه ثبت شده‌اند و امکان ویرایش آن‌ها وجود ندارد.
+                                در صورت نیاز به اصلاح اطلاعات با مدرسه تماس بگیر.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <p>© 2026 SMART SCHOOL | تمامی حقوق محفوظ است.</p>
+                <span>ساخته شده برای یادگیری بهتر 🌱</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<script src="js/student.js"></script>
+
+</body>
+</html>
