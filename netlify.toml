@@ -1,0 +1,14 @@
+# Static HTML/CSS/JS site — no framework or package manager.
+# The build only copies the frontend folders into `dist/` so that the
+# `backend/` folder (Express server source and SQLite database files)
+# is never published. Folder structure is preserved so the pages'
+# relative `../css` and `../js` links keep working.
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp -r html css js dist/"
+  publish = "dist"
+
+# There is no index.html at the site root; send visitors to the home page.
+[[redirects]]
+  from = "/"
+  to = "/html/index.html"
+  status = 302
